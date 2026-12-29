@@ -1,5 +1,5 @@
 {
-  "version": "v6.3.0",
+  "version": "v6.3.1",
   "feedbackFormUrl": "https://forms.gle/gFBZDgkSbj85zukP6",
   "githubUrl": "https://github.com/CelleryLin/selector_helper_react",
   "loading": "載入中...",
@@ -13,6 +13,7 @@
   "unknown": "未知",
   "backToV5": "切換使用 V5 版本",
   "semester": {
+    "summerMaster": "暑碩",
     "fall": "上",
     "spring": "下",
     "summer": "暑"

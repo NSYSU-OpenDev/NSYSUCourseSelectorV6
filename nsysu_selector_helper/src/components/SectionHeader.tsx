@@ -1,14 +1,5 @@
 import { FC, useState } from 'react';
-import {
-  Flex,
-  Menu,
-  MenuProps,
-  Drawer,
-  Button,
-  theme,
-  Select,
-  SelectProps,
-} from 'antd';
+import { Flex, Menu, MenuProps, Drawer, Button, theme, Select } from 'antd';
 import {
   BookOutlined,
   FileDoneOutlined,
@@ -21,6 +12,7 @@ import styled from 'styled-components';
 
 import { type AcademicYear } from '@/types';
 import { useTranslation } from '@/hooks';
+import { getSemesterOptions } from '@/services';
 import { useAppSelector } from '@/store/hooks';
 import { selectIsDarkMode } from '@/store';
 import banner from '@/assets/banner.svg';
@@ -136,21 +128,7 @@ const SectionHeader: FC<HeaderProps> = ({
     },
   ];
 
-  const semesterCodeMap: Record<number, string> = {
-    1: t('semester.fall'),
-    2: t('semester.spring'),
-    3: t('semester.summer'),
-  };
-
-  const semesterOptions: SelectProps['options'] = Object.keys(
-    availableSemesters.history,
-  )
-    .sort((a, b) => b.localeCompare(a))
-    .map((year) => ({
-      key: year,
-      label: `${year.slice(0, -1)} ${semesterCodeMap[parseInt(year.slice(-1)) as 1 | 2 | 3]}`,
-      value: year,
-    }));
+  const semesterOptions = getSemesterOptions(availableSemesters.history, t);
 
   const handleMenuClick = (e: { key: string }) => {
     setSelectedKey(e.key);
@@ -173,7 +151,7 @@ const SectionHeader: FC<HeaderProps> = ({
             onChange={(value) => setSelectedSemester(value as string)}
             options={semesterOptions}
             loading={!semesterOptions.length}
-            style={{ width: 120 }}
+            style={{ minWidth: 120 }}
           />
         </Flex>
         <StyledMenu

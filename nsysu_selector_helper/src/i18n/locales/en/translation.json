@@ -1,5 +1,5 @@
 {
-  "version": "v6.3.0",
+  "version": "v6.3.1",
   "feedbackFormUrl": "https://forms.gle/gFBZDgkSbj85zukP6",
   "githubUrl": "https://github.com/CelleryLin/selector_helper_react",
   "loading": "Loading...",
@@ -13,6 +13,7 @@
   "unknown": "Unknown",
   "backToV5": "Switch to use V5",
   "semester": {
+    "summerMaster": "Summer Master's",
     "fall": "Fall",
     "spring": "Spring",
     "summer": "Summer"

@@ -1,6 +1,25 @@
 {
   "announcements": [
     {
+      "version": "v6.3.1",
+      "date": "2026-12-29",
+      "title": "Summer semester labels for master's students",
+      "feedbackFormUrl": "https://forms.gle/gFBZDgkSbj85zukP6",
+      "dcForumUrl": "https://discord.gg/Md4x9frrHf",
+      "githubUrl": "https://github.com/NSYSU-OpenDev/NSYSUCourseSelectorV6/",
+      "contactEmail": "yochen0123@gmail.com",
+      "description": "The semester selector now shows the summer semester for master's students.",
+      "updates": [
+        "Fix: Show the semester name for code 0 and display unfamiliar codes as written"
+      ],
+      "features": [],
+      "knownIssues": ["Please report any issues to us"],
+      "termsOfUse": "By using this website, you agree to the [Terms of Use](https://github.com/NSYSU-OpenDev/NSYSUSelectorHelper/blob/main/term_of_use.md)",
+      "copyright": [
+        "Copyright © 2026 NSYSU Open Development Community. All rights reserved."
+      ]
+    },
+    {
       "version": "v6.3.0",
       "date": "2026-08-24",
       "title": "A clearer schedule, and dark mode fixed!",
