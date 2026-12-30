@@ -7,3 +7,4 @@ export * from './courseLabelService';
 export * from './announcementService';
 export * from './departmentCourseService';
 export * from './scheduleExportService';
+export * from './semesterService';
