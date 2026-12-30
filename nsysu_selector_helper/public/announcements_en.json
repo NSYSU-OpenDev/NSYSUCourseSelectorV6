@@ -10,7 +10,7 @@
       "contactEmail": "yochen0123@gmail.com",
       "description": "The semester selector now shows the summer semester for master's students.",
       "updates": [
-        "Fix: Show the semester name for code 0 and display unfamiliar codes as written"
+        "Fix: The semester menu now shows \"Summer Master's\" correctly"
       ],
       "features": [],
       "knownIssues": ["Please report any issues to us"],
